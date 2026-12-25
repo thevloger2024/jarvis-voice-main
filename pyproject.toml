@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-heygen-voice-module"
+version = "0.1.1"
+description = "Optional, consent-gated HeyGen cloud TTS adapter for JARVIS."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary - no redistribution granted" }
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["jarvis_voice*"]
